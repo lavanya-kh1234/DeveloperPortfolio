@@ -1,0 +1,46 @@
+total 40
+drwxr-x--- 6 lavanya_khandelwal lavanya_khandelwal 4096 Dec  4 09:35 .
+drwxr-xr-x 3 root               root               4096 Dec  4 09:12 ..
+-rw------- 1 lavanya_khandelwal lavanya_khandelwal    5 Dec  4 09:19 .bash_history
+-rw-r--r-- 1 lavanya_khandelwal lavanya_khandelwal  220 Dec  4 09:12 .bash_logout
+-rw-r--r-- 1 lavanya_khandelwal lavanya_khandelwal 3771 Dec  4 09:12 .bashrc
+drwxr-x--- 4 lavanya_khandelwal lavanya_khandelwal 4096 Dec  4 09:14 .cache
+drwxr-x--- 3 lavanya_khandelwal lavanya_khandelwal 4096 Dec  4 09:14 .config
+drwx------ 3 lavanya_khandelwal lavanya_khandelwal 4096 Dec  4 09:35 .local
+-rw-rw-r-- 1 lavanya_khandelwal lavanya_khandelwal    0 Dec  4 09:14 .motd_shown
+-rw-r--r-- 1 lavanya_khandelwal lavanya_khandelwal  807 Dec  4 09:12 .profile
+drwxr-xr-x 8 lavanya_khandelwal lavanya_khandelwal 4096 Dec  4 09:30 DeveloperPortfolio
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.3  0.2  24592 15500 ?        Ss   09:27   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  09:27   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   09:27   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  09:27   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          57  0.0  0.2  50676 17572 ?        S<s  09:27   0:00 /usr/lib/systemd/systemd-journald
+systemd+      89  0.0  0.1  22416 14524 ?        Ss   09:27   0:00 /usr/lib/systemd/systemd-resolved
+root          98  0.1  0.1  34788 12152 ?        Ss   09:27   0:01 /usr/lib/systemd/systemd-udevd
+root         119  0.0  0.0   2888  2012 ?        Ss   09:27   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         120  0.0  0.0   4472  3156 ?        Ss   09:27   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.7G     0  3.7G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.7G  4.0K  3.7G   1% /mnt/wsl
+drivers         275G  146G  129G  54% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.3G  955G   1% /
+none            3.7G   40K  3.7G   1% /mnt/wslg
+none            3.7G     0  3.7G   0% /usr/lib/wsl/lib
+rootfs          3.7G  3.4M  3.7G   1% /init
+none            3.7G  524K  3.7G   1% /run
+none            3.7G     0  3.7G   0% /run/lock
+none            3.7G     0  3.7G   0% /run/shm
+none            3.7G  104K  3.7G   1% /mnt/wslg/versions.txt
+none            3.7G  104K  3.7G   1% /mnt/wslg/doc
+C:\             275G  146G  129G  54% /mnt/c
+D:\             200G  100M  200G   1% /mnt/d
+tmpfs           3.7G     0  3.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           750M   12K  750M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.3Gi       562Mi       6.7Gi       4.1Mi       233Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
