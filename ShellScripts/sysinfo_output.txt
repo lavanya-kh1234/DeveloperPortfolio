@@ -1,0 +1,21 @@
+======================================
+SYSTEM INFORMATION REPORT
+Name: Lavanya Khandelwal
+Roll No: 2601010148
+Date: Sat Dec  5 09:15:34 UTC 2026
+======================================
+CPU Information:
+Model name:                              AMD Ryzen AI 5 330 w/ Radeon 820M
+Core(s) per socket:                      4
+
+Memory Information:
+Total Memory: 7.3Gi 
+Used Memory: 585Mi
+
+Top 3 Processes by CPU Usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+_chrony      240  0.0  0.0  20424  6280 ?        S    08:45   0:00 /usr/sbin/chronyd -n -F 1 -x
+_chrony      259  0.0  0.0  12096  2492 ?        S    08:45   0:00 /usr/sbin/chronyd -n -F 1 -x
+lavanya+     379  0.0  0.0   6268  5588 pts/0    Ss+  08:45   0:00 -bash
+======================================
+Report generated successfully.
