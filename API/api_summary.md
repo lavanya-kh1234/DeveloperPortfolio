@@ -37,3 +37,33 @@
 Both APIs were accessed successfully.
 The responses were saved and processed using
 Linux command-line tools.
+## 5. What is a REST API?
+
+A REST API allows two applications to communicate
+over the internet using HTTP requests.
+It allows clients to request data from a server,
+often in JSON format.
+
+## 6. HTTP Status Codes
+
+- 200 OK: The request was successful.
+- 404 Not Found: The requested resource does not exist
+  or could not be found on the server.
+
+## 7. jq Filter and Explanation
+
+```bash
+cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
+```
+
+- cat: Reads the saved JSON file.
+- | : Passes the output to the jq command.
+- jq: Filters and processes JSON data.
+- name:.name : Extracts the user's name.
+- repos:.public_repos : Extracts the public repository count.
+- followers:.followers : Extracts the follower count.
+- joined:.created_at : Extracts the account creation date.
+
+This filter creates a new JSON object containing
+only the required information.
+
