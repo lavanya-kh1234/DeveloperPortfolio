@@ -227,3 +227,6 @@ __marimo__/
 
 # VS Code settings
 .vscode/
+
+*.pyc
+.DS_Store
