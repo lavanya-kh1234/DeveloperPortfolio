@@ -85,3 +85,13 @@ This project helps develop practical knowledge of
 Linux, shell scripting, version control, API interaction
 and professional developer skills.
 
+
+## Professional Profile Screenshots
+
+- [GitHub Profile Screenshot](Screenshots/github_profile.png)
+- [LinkedIn Profile Screenshot](Screenshots/linkedin_profile.png)
+
+## Live Portfolio Website
+
+- [Visit My Portfolio](https://lavanya-kh1234.github.io/DeveloperPortfolio/)
+
