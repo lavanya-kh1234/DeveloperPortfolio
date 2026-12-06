@@ -7,11 +7,11 @@ and pursue a career in Data Science and AI/ML.
 
 ## Semester 1 - Current Foundation
 
-- Learn Python, HTML and CSS.
-- Understand Linux and Bash scripting.
-- Practise Git and GitHub.
-- Learn REST APIs and JSON.
-- Complete the DeveloperPortfolio capstone project.
+- Learned Python, HTML and CSS basics.
+- Learned Linux commands and Bash scripting.
+- Used Git, GitHub and VS Code.
+- Worked with REST APIs, JSON, curl and jq.
+- Milestone: Completed the DeveloperPortfolio capstone project.
 
 ## Semester 2 - Core Technical Skills
 
